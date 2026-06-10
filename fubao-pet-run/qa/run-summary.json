@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "run_dir": "fubao-pet-run",
+  "spritesheet": "fubao-pet-run/final/spritesheet.webp",
+  "validation": "fubao-pet-run/final/validation.json",
+  "contact_sheet": "fubao-pet-run/qa/contact-sheet.png",
+  "review": "fubao-pet-run/qa/review.json",
+  "package": "fubao-pet-run/package/fubao"
+}

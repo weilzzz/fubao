@@ -1,0 +1,24 @@
+# Local Codex configuration
+.codex/
+.env
+.env.*
+
+# Private source photos and machine-specific run metadata
+fubao-pet-run/references/
+fubao-pet-run/pet_request.json
+fubao-pet-run/imagegen-jobs.json
+
+# Generated and intermediate assets
+fubao-pet-run/decoded/
+fubao-pet-run/frames/
+fubao-pet-run/generated/
+fubao-pet-run/final/spritesheet.png
+fubao-pet-run/qa/previews/
+
+# Local helper scripts that require external credentials
+fubao-pet-run/generate-base.ps1
+fubao-pet-run/generate_row.py
+
+# Python cache
+__pycache__/
+*.pyc
